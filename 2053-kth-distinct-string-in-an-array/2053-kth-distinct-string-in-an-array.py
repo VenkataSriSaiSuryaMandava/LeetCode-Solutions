@@ -4,14 +4,12 @@ class Solution:
 
         for string in arr:
             arrCount[string] += 1
-        
-        i = 0
 
         for string in arr:
             if arrCount[string] == 1:
-                i += 1
+                k -= 1
             
-            if i == k:
+            if k == 0:
                 return string
         
         return ""
