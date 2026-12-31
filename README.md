@@ -2364,6 +2364,7 @@ This repository is actively updated as I continue solving new problems on LeetCo
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/VenkataSriSaiSuryaMandava/LeetCode-Solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1584-min-cost-to-connect-all-points](https://github.com/VenkataSriSaiSuryaMandava/LeetCode-Solutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1615-maximal-network-rank](https://github.com/VenkataSriSaiSuryaMandava/LeetCode-Solutions/tree/master/1615-maximal-network-rank) |
+| [1791-find-center-of-star-graph](https://github.com/VenkataSriSaiSuryaMandava/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/VenkataSriSaiSuryaMandava/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/VenkataSriSaiSuryaMandava/LeetCode-Solutions/tree/master/2246-longest-path-with-different-adjacent-characters) |
 | [2392-build-a-matrix-with-conditions](https://github.com/VenkataSriSaiSuryaMandava/LeetCode-Solutions/tree/master/2392-build-a-matrix-with-conditions) |
